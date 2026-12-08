@@ -7,7 +7,7 @@
 - Rodolfo Torres Reyes
 - José de Jesús Puente González
 - Miguel Ángel Guzmán Torres
-- Brayan Ramos Siller
+- Angostura Cachondo 2
 
 ### Descripción del proyecto
 La tecnología se ha convertido en una herramienta fundamental para mejorar la eficiencia
